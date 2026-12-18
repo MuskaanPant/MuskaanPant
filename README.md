@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=200&section=header&text=Muskaan%20Pant&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%26%20Data%20Science%20Engineer&descSize=22&descAlignY=65&descColor=ffffff" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:ff6ec7&height=220&section=header&text=Muskaan%20Pant&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer&descSize=22&descAlignY=60&descColor=ffffff" width="100%" alt="banner" />
 
 <div align="center">
 
@@ -154,5 +154,5 @@ A Python system that watches network traffic and blocks suspicious IPs.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,100:6a11cb&height=110&section=footer" width="100%" alt="footer" />
 
