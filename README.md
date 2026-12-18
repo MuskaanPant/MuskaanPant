@@ -100,6 +100,37 @@ A Python system that watches network traffic and blocks suspicious IPs.
 </table>
 
 <br/>
+## 🔍 Project Deep Dive
+
+### 🚌 [UNI-Bus: Smart University Bus Tracking System](https://github.com/MuskaanPant/GeuBus-Smart-DBMS-Based-Management-System-main)
+
+> A GPS-powered transportation management platform for educational institutions, tracking 200+ buses for 5000+ students in real time.
+
+**Core Modules:**
+
+| Module | Highlights |
+|---|---|
+| 🔐 Auth | JWT authentication · Role-based access control |
+| 📍 Live Tracking | GPS location updates every 30 seconds · Real-time push with Socket.io · Map view with Leaflet.js |
+| 🚌 Scale | 200+ buses · 5000+ students managed |
+| ⏱️ Prediction | Improved bus arrival prediction accuracy |
+
+**Architecture:**
+
+```text
+Frontend  ->  React.js · Leaflet.js
+Backend   ->  Node.js · Express.js · Socket.io · REST APIs
+Database  ->  MySQL
+Security  ->  JWT authentication · Role-based access control
+```
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuskaanPant/GeuBus-Smart-DBMS-Based-Management-System-main)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white)
+
+---
 
 ## 👑 Leadership
 
