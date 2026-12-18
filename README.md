@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=200&section=header&text=hey%2C%20I'm%20Muskaan%20%E2%9C%A8&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=200&section=header&text=Muskaan%20Pant&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%26%20Data%20Science%20Engineer&descSize=22&descAlignY=65&descColor=ffffff" width="100%" alt="banner" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Developer+%F0%9F%92%BB;AI%2FML+Engineer+%F0%9F%A7%A0;Data+Science+Enthusiast+%F0%9F%93%8A;Executive+Head+%40+GEU+ACM+%F0%9F%9A%80" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=640&height=40&lines=AI+%26+Data+Science+Engineer+%F0%9F%A7%A0;Full-Stack+Developer+%F0%9F%92%BB;Machine+Learning+%7C+Data+%7C+Automation+%F0%9F%93%8A;Executive+Head+%40+GEU+ACM+%F0%9F%9A%80" alt="typing" />
 
 <br/>
 
@@ -155,3 +155,4 @@ A Python system that watches network traffic and blocks suspicious IPs.
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer" />
+
