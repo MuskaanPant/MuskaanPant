@@ -1,163 +1,157 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=Muskaan%20Pant&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%7C%20AI%2FML%20%7C%20Data%20Science&descSize=20&descAlignY=60" alt="Muskaan Pant banner" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=200&section=header&text=hey%2C%20I'm%20Muskaan%20%E2%9C%A8&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="banner" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Building+scalable+software+and+intelligent+systems;Full-Stack+%7C+AI%2FML+%7C+Data+Science;Executive+Head+%40+GEU+ACM" alt="Typing animation" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MuskaanPant&label=Profile%20Views&color=2F81F7&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/CSE-Class%20of%202027-1e3c72?style=flat" alt="CSE 2027" />
-  <img src="https://img.shields.io/badge/GEU%20ACM-Executive%20Head-8957e5?style=flat" alt="GEU ACM" />
-  <img src="https://img.shields.io/badge/Open%20to-Internships-2ea043?style=flat" alt="Open to internships" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Developer+%F0%9F%92%BB;AI%2FML+Engineer+%F0%9F%A7%A0;Data+Science+Enthusiast+%F0%9F%93%8A;Executive+Head+%40+GEU+ACM+%F0%9F%9A%80" alt="typing" />
 
----
+<br/>
 
-## 👩‍💻 About Me
+![Views](https://komarev.com/ghpvc/?username=MuskaanPant&label=visitors&color=bd93f9&style=for-the-badge)
+![CSE](https://img.shields.io/badge/CSE-'27-ff79c6?style=for-the-badge)
+![ACM](https://img.shields.io/badge/GEU%20ACM-Executive%20Head-bd93f9?style=for-the-badge)
 
-I'm a Computer Science student who enjoys turning ideas into **production-ready software**. Whether it's a real-time tracking platform, a containerized virtual lab, or a security monitoring tool, I aim to build solutions that are **scalable, maintainable, and impactful**.
+</div>
 
-```yaml
-name:           Muskaan Pant
-role:           Computer Science Student (CSE '27)
-specialization:
-  - Full Stack Development
-  - Artificial Intelligence & Machine Learning
-  - Data Science
-leadership:     Executive Head, GEU ACM Student Chapter
-focus:
-  - Scalable Web Applications
-  - AI-Powered Products
-  - Real-Time Systems
-  - Distributed Architectures
-```
+<br/>
 
----
+<table align="center">
+<tr>
+<td width="55%" valign="top">
 
-## 🛠️ Tech Stack
+### 🌸 About me
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,python,js,html,css,docker,linux,git,github&perline=13" alt="Tech stack" />
-</p>
+I turn ideas into **scalable, production-ready software**. From real-time GPS tracking to Docker-powered coding labs and network security tools, I like building things that solve real problems.
 
-**Areas of interest:** Full Stack Engineering · Machine Learning Systems · Backend Architecture · Database Design · Cloud Computing · DevOps & Automation · Data Science
+Right now I'm going deeper into **AI, ML and Data Science** while leading a 500+ member tech community.
 
----
+</td>
+<td width="45%" valign="top">
 
-## 🚀 Featured Projects
+### ⚡ Quick facts
 
-### 🚌 UNI-Bus: Smart University Bus Tracking System
+- 🎓 CSE student, class of 2027
+- 👑 Executive Head, GEU ACM
+- 🔭 Learning: AI, Data Science, Advanced ML
+- 🛠️ Building: MERN apps and AI products
+- 🎯 Improving: DSA, code quality, architecture
+- 📚 1300+ course modules completed
 
-A GPS-powered transportation management platform for educational institutions.
+</td>
+</tr>
+</table>
 
-- Managed **200+ buses** and **5000+ students**
-- Built on the MERN architecture with **live GPS tracking** (30-second real-time updates)
-- JWT authentication and role-based access control
-- Improved arrival prediction accuracy
+<br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white)
+## 🧰 Toolbox
 
----
+<div align="center">
 
-### 🎓 Sikhsha-Box: Containerized Virtual Education Platform
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,python,js,html,css,docker,linux,git&theme=dark&perline=12" alt="skills" />
 
-A browser-based virtual programming lab powered by Docker containers.
+</div>
 
-- Isolated coding environments with browser-accessible terminals
-- Resource-controlled containers supporting **8+ programming languages**
-- Deployment in **under 10 seconds**
-- Reduced infrastructure costs by **70%**
+<br/>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Shell](https://img.shields.io/badge/Shell%20Scripting-4EAA25?style=flat&logo=gnubash&logoColor=white)
+## 🚀 Things I've built
 
----
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 🛡️ Intrusion Firewall Detection System
+### 🚌 UNI-Bus
+*Smart bus tracking*
 
-A Python-based security system that monitors network traffic, detects suspicious activity, and enforces basic firewall protection.
+Live GPS tracking for **200+ buses** and **5000+ students**, updating every 30 seconds.
 
-- Real-time monitoring of incoming and outgoing traffic
-- Rule-based intrusion detection for unauthorized access attempts
-- Basic firewall functionality to block unknown and malicious IPs
-- Improved network visibility through automated threat monitoring
+- JWT auth + role-based access
+- Better arrival prediction
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-0A66C2?style=flat)
-![Sockets](https://img.shields.io/badge/Socket%20Programming-444444?style=flat)
-![IDS](https://img.shields.io/badge/Intrusion%20Detection-B60205?style=flat)
+`React` `Node` `Express` `MySQL` `Socket.io` `Leaflet`
 
----
+</td>
+<td width="33%" valign="top">
 
-## 🏆 Leadership
+### 🎓 Sikhsha-Box
+*Virtual coding labs*
 
-**Executive Head, GEU ACM Student Chapter**
+Browser-based programming labs powered by Docker containers.
 
-- Led large-scale technical events
-- Managed a **500+ member** community
-- Organized hackathons and coding competitions
-- Conducted technical workshops and mentoring sessions
+- 8+ languages supported
+- Deploys in under 10 seconds
+- Cut infra costs by **70%**
 
----
+`Docker` `Linux` `Node` `React` `Shell`
 
-## 🎯 Current Mission
+</td>
+<td width="33%" valign="top">
 
-```python
-current_mission = {
-    "learning":  ["Artificial Intelligence", "Data Science", "Advanced Machine Learning"],
-    "building":  ["Scalable MERN Applications", "AI-Powered Products", "Cloud Native Solutions"],
-    "improving": ["Data Structures & Algorithms", "Code Quality", "Architecture Design"],
-}
-```
+### 🛡️ Intrusion Firewall
+*Network security*
 
----
+A Python system that watches network traffic and blocks suspicious IPs.
 
-## 📊 By The Numbers
+- Real-time monitoring
+- Rule-based intrusion detection
+- Basic firewall protection
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ACM%20Community-500%2B%20Members-2F81F7?style=for-the-badge" alt="ACM members" />
-  <img src="https://img.shields.io/badge/Course%20Modules-1300%2B%20Completed-8957e5?style=for-the-badge" alt="Course modules" />
-  <img src="https://img.shields.io/badge/Technical%20Events%20Led-3%2B-2ea043?style=for-the-badge" alt="Events led" />
-</p>
+`Python` `Sockets` `Networking` `IDS`
 
----
+</td>
+</tr>
+</table>
 
-## 📈 GitHub Stats
+<br/>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MuskaanPant&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuskaanPant&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## 👑 Leadership
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MuskaanPant&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+> **Executive Head, GEU ACM Student Chapter**
+>
+> 🔹 Led large-scale technical events
+> 🔹 Managed a 500+ member community
+> 🔹 Organized hackathons and coding competitions
+> 🔹 Ran technical workshops and mentoring sessions
 
----
+<br/>
 
-## 🤝 Connect With Me
+## 📈 My GitHub in numbers
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muskaan-pant/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:muskaanpant246@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/MuskaanPant"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>"Great software is not just code. It is a solution to a real problem."</i>
-  <br/>
-  <b>Build. Learn. Lead. Repeat.</b>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuskaanPant&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuskaanPant&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117" alt="langs" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=100&section=footer" width="100%" alt="footer" />
+</div>
 
+<br/>
+
+<details>
+<summary><b>🎯 What I'm working on right now (click to open)</b></summary>
+
+<br/>
+
+| 📖 Learning | 🔨 Building | 🌱 Improving |
+|---|---|---|
+| Artificial Intelligence | Scalable MERN apps | Data Structures & Algorithms |
+| Data Science | AI-powered products | Code quality |
+| Advanced Machine Learning | Cloud-native solutions | Architecture design |
+
+</details>
+
+<br/>
+
+## 💌 Let's connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/muskaan-pant/"><img src="https://img.shields.io/badge/LinkedIn-bd93f9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:muskaanpant246@gmail.com"><img src="https://img.shields.io/badge/Email-ff79c6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+*"Great software is not just code. It is a solution to a real problem."*
+
+**Build. Learn. Lead. Repeat.** 💜
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer" />
